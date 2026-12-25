@@ -118,7 +118,7 @@ This prototype explores concepts relevant to:
 
 ## Disclaimer
 
-This project is an educational engineering prototype developed using simulated sensor data. It has not been validated using physical industrial pumps and is not intended for safety-critical industrial decisions.
+This project is an educational engineering prototype developed using simulated sensor data. It has not been validated using physical industrial pumps and is not intended for safety-critical industrial decisiorns.
 
 ## Developer
 
